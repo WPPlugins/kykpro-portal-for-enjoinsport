@@ -1,0 +1,135 @@
+/**
+ * Стили фронтенда плагина EnJoinSport API.
+ */
+
+.ejs-wrapper {
+	margin: 1em 0;
+	overflow-x: auto;
+}
+
+.ejs-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+
+.ejs-table th,
+.ejs-table td {
+	padding: 8px 12px;
+	border: 1px solid #e2e2e2;
+	text-align: left;
+	vertical-align: top;
+}
+
+.ejs-table thead th {
+	background: #f6f7f7;
+	font-weight: 600;
+}
+
+.ejs-table tbody tr:nth-child(odd) {
+	background: #fbfbfc;
+}
+
+.ejs-table .ejs-empty {
+	color: #999;
+}
+
+.ejs-error {
+	padding: 10px 14px;
+	background: #fcf0f1;
+	border-left: 4px solid #d63638;
+	color: #3c434a;
+}
+
+.ejs-error-detail {
+	background: transparent;
+	border-left-color: #dba617;
+}
+
+.ejs-empty-list {
+	color: #646970;
+}
+
+/* Календарь соревнований: фильтры и подробности. */
+
+.ejs-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px;
+	margin: 0 0 14px;
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border: 1px solid #e2e2e2;
+}
+
+.ejs-filter {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 13px;
+}
+
+.ejs-filter input[type="text"] {
+	padding: 5px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	min-width: 160px;
+}
+
+.ejs-button {
+	display: inline-block;
+	padding: 6px 14px;
+	background: #2271b1;
+	border: 1px solid #2271b1;
+	border-radius: 3px;
+	color: #fff;
+	font-size: 13px;
+	line-height: 1.4;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.ejs-button:hover,
+.ejs-button:focus {
+	background: #135e96;
+	border-color: #135e96;
+	color: #fff;
+}
+
+.ejs-reset {
+	font-size: 13px;
+}
+
+.ejs-found {
+	font-size: 13px;
+	color: #646970;
+}
+
+.ejs-details-row {
+	display: none;
+}
+
+.ejs-details-row.ejs-details-open {
+	display: table-row;
+}
+
+.ejs-details-row > td {
+	background: #f6f7f7;
+}
+
+.ejs-details {
+	display: grid;
+	grid-template-columns: minmax(140px, 220px) 1fr;
+	gap: 6px 16px;
+	margin: 8px 0;
+	font-size: 13px;
+}
+
+.ejs-details dt {
+	font-weight: 600;
+}
+
+.ejs-details dd {
+	margin: 0;
+}

@@ -1,0 +1,92 @@
+.ejs-portal{--ejs-ink:#17334b;--ejs-blue:#096e91;--ejs-line:#dce6eb;color:var(--ejs-ink);font-family:Arial,sans-serif;font-size:16px;line-height:1.55}.ejs-portal *{box-sizing:border-box}.ejs-portal h2{font-size:30px;margin:0 0 18px;line-height:1.2;color:var(--ejs-ink)}.ejs-portal h3{font-size:21px;margin:12px 0}.ejs-portal a{color:var(--ejs-blue)}.ejs-eyebrow{font-size:12px;letter-spacing:1.8px;font-weight:bold;color:#607a88;margin-bottom:10px}.ejs-muted{font-size:14px;color:#647885}.ejs-shell{display:grid;grid-template-columns:225px minmax(0,1fr);gap:30px}.ejs-side{background:#f0f5f7;border-radius:8px;padding:18px;align-self:start}.ejs-side-title{font-size:11px;letter-spacing:1px;margin:4px 10px 14px;color:#647885}.ejs-side>a{display:block;padding:12px 10px;margin:4px 0;text-decoration:none;border-radius:5px}.ejs-side>a[aria-current]{background:#17334b;color:white}.ejs-side .ejs-form{margin:18px 10px 0}.ejs-main{min-width:0}.ejs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.ejs-portal .ejs-field{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:normal;margin:0 0 18px}.ejs-grid .ejs-field{margin:0}.ejs-portal input:not([type=checkbox]):not([type=hidden]),.ejs-portal select,.ejs-portal textarea{font:inherit;color:#17334b;width:100%;min-width:0;max-width:100%;border:1px solid #b7cbd5;border-radius:5px;background:white;padding:11px 12px;height:auto;box-shadow:none}.ejs-portal input:focus,.ejs-portal textarea:focus,.ejs-portal select:focus{outline:2px solid #168bb1;outline-offset:2px}.ejs-portal .ejs-button{display:inline-block;border:0;border-radius:5px;background:#096e91;color:white;padding:12px 20px;font-size:14px;font-weight:bold;text-decoration:none;line-height:1.4;cursor:pointer;box-shadow:none;text-shadow:none;white-space:normal}.ejs-portal .ejs-button:hover{background:#17445d}.ejs-form>.ejs-button{margin-top:20px}.ejs-check{display:flex;gap:10px;align-items:baseline;margin:20px 0;font-size:14px;font-weight:normal}.ejs-check input{flex:0 0 auto}.ejs-notice{padding:16px 18px;background:#edf5fa;border-left:4px solid #2585a7;margin:0 0 24px;border-radius:4px}.ejs-notice.is-error{background:#fff2ef;border-color:#c95740;color:#7e2b1a}.ejs-notice.is-success{background:#edf7f2;border-color:#328460;color:#23583f}.ejs-card{border:1px solid var(--ejs-line);border-radius:8px;padding:24px;margin:20px 0;background:white}.ejs-card h3 a{text-decoration:none}.ejs-badge{display:inline-block;background:#eaf3f5;border-radius:4px;padding:4px 10px;color:#28617a;font-size:12px}.ejs-empty{padding:28px;background:#f4f7f8;border:1px dashed #bdced7;border-radius:7px;margin:20px 0}.ejs-details{border:1px solid var(--ejs-line);padding:18px;border-radius:6px;margin:24px 0}.ejs-details summary{cursor:pointer;font-weight:bold}.ejs-details[open] summary{margin-bottom:22px}.ejs-auth{max-width:650px;margin:5px auto 30px;padding:30px;background:#f5f8fa;border-radius:8px}.ejs-tabs{display:flex;gap:24px;border-bottom:1px solid #cfdee5;padding:15px 0;margin-bottom:25px}.ejs-tabs a{font-weight:bold}.ejs-search{display:flex;align-items:end;gap:14px;margin:28px 0}.ejs-search label{flex:1;font-size:14px}.ejs-search input{margin-top:6px}.ejs-facts{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px;margin:24px 0}.ejs-facts dt{font-weight:bold}.ejs-facts dd{margin:0;overflow-wrap:anywhere}.ejs-portal-page #primary{width:100%;float:none}.ejs-portal-page #secondary{display:none}.ejs-portal-page #page{max-width:1200px}.ejs-portal-page .entry-content{padding-top:10px}.ejs-portal-page .header-image{display:none}.ejs-portal-page .site-content{margin-right:0}.ejs-portal-page .entry-title{font-size:20px;color:#617584;border-bottom:1px solid #e0e8ec;padding-bottom:16px}.ejs-portal-page .entry-content .ejs-portal a{word-break:normal}@media(max-width:760px){.ejs-shell{grid-template-columns:1fr;gap:22px}.ejs-side{display:flex;flex-wrap:wrap;gap:5px;padding:12px}.ejs-side-title{width:100%}.ejs-side>a{padding:8px;font-size:13px;margin:0}.ejs-side .ejs-form{margin:0}.ejs-side .ejs-button{margin:0;padding:8px}.ejs-grid{grid-template-columns:1fr}.ejs-auth{padding:20px 15px}.ejs-facts{grid-template-columns:1fr;gap:5px}.ejs-facts dd{margin-bottom:12px}.ejs-portal h2{font-size:25px}.ejs-card{padding:18px}.ejs-search{align-items:stretch;flex-direction:column}}
+
+/* Forms supplied by EnJoinSport live inside the site's account shell. */
+.ejs-portal .ejs-auth-shell{max-width:720px;margin:28px auto 48px;background:#fff;border:1px solid #dce6ed;border-radius:14px;overflow:hidden;box-shadow:0 14px 42px rgba(22,52,72,.08)}
+.ejs-portal .ejs-auth-header{padding:30px 34px 22px;background:#f3f8fa;border-bottom:1px solid #e0eaf0}
+.ejs-portal .ejs-auth-header .ejs-eyebrow{margin:0 0 10px;color:#43809a;font-size:11px;letter-spacing:.13em}
+.ejs-portal .ejs-auth-header h2{margin:0;color:#173449;font-size:30px;line-height:1.18;letter-spacing:-.025em}
+.ejs-portal .ejs-auth-header>p:last-child{margin:9px 0 0;color:#6a7f8c;font-size:14px;line-height:1.55}
+.ejs-portal .ejs-auth-tabs{display:flex;gap:4px;flex-wrap:wrap;padding:12px 22px;border-bottom:1px solid #e5edf1;background:#fff}
+.ejs-portal .ejs-auth-tabs a{display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;color:#607e90;font-size:14px;font-weight:600;text-decoration:none;border-radius:7px;line-height:1.4}
+.ejs-portal .ejs-auth-tabs a:hover{color:#145d7b;background:#f1f7fa}
+.ejs-portal .ejs-auth-tabs a[aria-current="page"]{background:#e9f4f8;color:#146380}
+.ejs-portal .ejs-auth-tabs a:focus-visible{outline:2px solid #2587a8;outline-offset:2px}
+.ejs-portal .ejs-auth-content{padding:30px 34px 36px}
+.ejs-portal #ejs-sdk-status:not([hidden]){margin:0 0 20px;padding:12px 15px;background:#f2f7fa;border-left:3px solid #6aabc1;border-radius:5px;color:#536f7d;font-size:13px;line-height:1.5}
+.ejs-portal .ejs-auth-content enj-register,.ejs-portal .ejs-auth-content enj-login,.ejs-portal .ejs-auth-content enj-reset-password,.ejs-portal .ejs-auth-content enj-password-reset,.ejs-portal .ejs-auth-content enj-user{display:block;max-width:100%}
+.ejs-portal.ejs-events .ejs-card{border-color:#dce6ed;border-radius:12px;box-shadow:0 5px 18px rgba(22,52,72,.04)}
+.ejs-portal .ejs-search{flex-wrap:wrap;align-items:end}
+.ejs-portal .ejs-search label{min-width:170px}
+@media(max-width:600px){.ejs-portal .ejs-auth-shell{margin:18px auto 30px;border-radius:10px}.ejs-portal .ejs-auth-header{padding:23px 20px 18px}.ejs-portal .ejs-auth-header h2{font-size:25px}.ejs-portal .ejs-auth-tabs{padding:9px 10px;gap:2px}.ejs-portal .ejs-auth-tabs a{padding:8px 9px;font-size:13px}.ejs-portal .ejs-auth-content{padding:22px 20px 26px}.ejs-portal .ejs-search{display:grid;grid-template-columns:1fr}.ejs-portal .ejs-search label{min-width:0}}
+
+
+.ejs-sdk-calendar enj-events[data-enj-pending]{display:none}
+.ejs-sdk-calendar .ejs-calendar-status{padding:16px 18px;border-radius:8px;background:#f3f8fa;color:#395b6d}
+.ejs-sdk-calendar .ejs-calendar-status[hidden]{display:none}
+.ejs-sdk-calendar .enj_ui-lead-form{max-width:none;padding:0}
+.ejs-sdk-calendar .enj-table-wrap{border:1px solid #e1e9ed;border-radius:8px}
+.ejs-portal.ejs-sdk-calendar{font-family:inherit;color:#17334b}
+.ejs-portal.ejs-sdk-calendar .enj-events-filters{gap:16px;margin:18px 0 20px}
+.ejs-portal.ejs-sdk-calendar .enj-events-filters .enj_ui-input-label{color:#526c7d;font-size:13px;font-weight:600}
+.ejs-portal.ejs-sdk-calendar .enj-events-filters select{min-height:44px;border:1px solid #bdcfda;border-radius:5px;background:#fff;color:#17334b}
+.ejs-portal.ejs-sdk-calendar .enj-table{width:100%;table-layout:fixed;font-size:13px;line-height:1.45}
+.ejs-portal.ejs-sdk-calendar .enj-table th,.ejs-portal.ejs-sdk-calendar .enj-table td{min-width:0;padding:11px 7px;white-space:normal;overflow-wrap:anywhere;vertical-align:top}
+.ejs-portal.ejs-sdk-calendar .enj-table th{background:#eff5f8;color:#36596e;font-weight:700;line-height:1.3;overflow-wrap:normal;word-break:normal}
+.ejs-portal.ejs-sdk-calendar .enj-table td{color:#263f4d}
+.ejs-portal.ejs-sdk-calendar .enj-table tbody tr:nth-child(even){background:#f9fbfc}
+.ejs-portal.ejs-sdk-calendar .enj-table tbody tr:hover{background:#f2f8fb}
+.ejs-portal.ejs-sdk-calendar .enj-table td.enj-events-actions{width:auto;white-space:normal}
+.ejs-portal.ejs-sdk-calendar .enj-table .enj-events-actions button{width:100%;min-width:0;padding:9px 4px;border-radius:5px;background:#367db8;color:#fff;font-size:12px;line-height:1.25}
+.ejs-portal.ejs-sdk-calendar .enj-table .enj-events-actions button:hover{background:#265f91}
+.ejs-portal.ejs-sdk-calendar .enj-table .enj-events-actions button:focus-visible{outline:2px solid #176d8d;outline-offset:2px}
+@media(min-width:1101px){
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(1){width:11%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(2){width:19%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(3){width:14%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(4){width:12%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(5){width:11%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(6){width:15%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(7){width:10%}
+ .ejs-portal.ejs-sdk-calendar .enj-table th:nth-child(8){width:8%}
+}
+body.ejs-portal-page .enj-events-dialog{font-family:inherit;color:#17334b;border-radius:10px}
+body.ejs-portal-page .enj-events-dialog .enj_ui-button-primary{background:#367db8;color:#fff;border-radius:5px}
+body.ejs-portal-page .enj-events-dialog .enj_ui-button-primary:hover{background:#265f91}
+
+@media(max-width:1100px){
+ .ejs-sdk-calendar .enj-table-wrap{overflow:visible;border:0}
+ .ejs-sdk-calendar .enj-table,.ejs-sdk-calendar .enj-table tbody,.ejs-sdk-calendar .enj-table tr,.ejs-sdk-calendar .enj-table td{display:block;width:100%}
+ .ejs-sdk-calendar .enj-table thead{display:none}
+ .ejs-sdk-calendar .enj-table tr{margin:0 0 16px;padding:14px 16px;border:1px solid #dce6eb;border-radius:10px;background:#fff}
+ .ejs-portal.ejs-sdk-calendar .enj-table td{padding:7px 0;border:0;white-space:normal;overflow-wrap:anywhere}
+ .ejs-sdk-calendar .enj-table td:before{display:block;color:#627985;font-size:12px;font-weight:600;margin-bottom:3px}
+ .ejs-sdk-calendar .enj-table td:nth-child(1):before{content:"№ соревнования"}
+ .ejs-sdk-calendar .enj-table td:nth-child(2):before{content:"Название"}
+ .ejs-sdk-calendar .enj-table td:nth-child(3):before{content:"Даты проведения"}
+ .ejs-sdk-calendar .enj-table td:nth-child(4):before{content:"Участвующие классы"}
+ .ejs-sdk-calendar .enj-table td:nth-child(5):before{content:"Категории"}
+ .ejs-sdk-calendar .enj-table td:nth-child(6):before{content:"Место проведения"}
+ .ejs-sdk-calendar .enj-table td:nth-child(7):before{content:"№ ЕКП"}
+ .ejs-portal.ejs-sdk-calendar .enj-table td.enj-events-actions{width:100%;white-space:normal;padding-top:12px}
+ .ejs-sdk-calendar .enj-table td.enj-events-actions button{width:100%}
+}
+
+.ejs-portal .ejs-auth-shell{max-width:500px;margin:36px auto 56px;border:1px solid #dce7eb;border-radius:16px;box-shadow:0 16px 45px rgba(23,51,75,.08);overflow:hidden}
+.ejs-portal .ejs-auth-shell--register,.ejs-portal .ejs-auth-shell--user{max-width:640px}
+.ejs-portal .ejs-auth-content{padding:38px 42px 34px}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form{padding:0;max-width:none}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form h3{margin:0 0 26px;color:#17334b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:26px;line-height:1.2;letter-spacing:-.025em}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form label.enj_ui-input{margin-bottom:18px}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form .enj_ui-input-label{font-size:14px;font-weight:600;color:#314d5d}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form input:not([type=checkbox]),.ejs-portal .ejs-auth-content .enj_ui-lead-form select{min-height:48px;border:1px solid #bbced7;border-radius:8px;background:#fff;padding:10px 13px;color:#17334b}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form input:focus-visible,.ejs-portal .ejs-auth-content .enj_ui-lead-form select:focus-visible{outline:2px solid #197c9d;outline-offset:2px;border-color:#197c9d}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form button[type=submit],.ejs-portal .ejs-auth-content .enj_ui-lead-form button[data-action=logout]{min-height:48px;border:0;border-radius:8px;background:#126c8a;color:#fff;font-weight:700;box-shadow:none}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form button[type=submit]:hover,.ejs-portal .ejs-auth-content .enj_ui-lead-form button[data-action=logout]:hover{background:#0d536d}
+.ejs-portal .ejs-auth-content .enj_ui-lead-form button:focus-visible,.ejs-portal .ejs-auth-links a:focus-visible{outline:2px solid #197c9d;outline-offset:3px}
+.ejs-portal .ejs-auth-links{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:24px;text-align:center;font-size:14px;line-height:1.5}
+.ejs-portal .ejs-auth-links a{color:#126783;font-weight:600;text-decoration:none}
+.ejs-portal .ejs-auth-links a:hover{text-decoration:underline}
+.ejs-portal .ejs-auth-signup{width:100%;margin:0;padding-top:20px;border-top:1px solid #e5edf0;color:#536c79}
+.ejs-portal .ejs-auth-links [hidden]{display:none!important}
+@media(max-width:600px){.ejs-portal .ejs-auth-shell{margin:20px auto 32px;border-radius:12px}.ejs-portal .ejs-auth-content{padding:28px 22px}.ejs-portal .ejs-auth-content .enj_ui-lead-form h3{font-size:24px}}
+.ejs-portal #ejs-sdk-status.ejs-loading-card:not([hidden]){display:flex;align-items:center;gap:14px;margin:0;min-height:110px;padding:20px;border:1px solid #e1ebf0;border-radius:9px;background:#f7fafb;color:#395b6d}.ejs-loading-card__spinner{width:26px;height:26px;flex:0 0 26px;border:3px solid #d4e6ed;border-top-color:#197592;border-radius:50%;animation:ejs-wait-spin .8s linear infinite}.ejs-loading-card__copy{display:flex;flex-direction:column;gap:3px;line-height:1.45}.ejs-loading-card__title{font-size:14px;font-weight:600;color:#254b5c}.ejs-loading-card__detail{font-size:13px;color:#6b8591}.ejs-loading-card__retry{margin-left:auto;padding:8px 13px;border:1px solid #b9d1dc;border-radius:6px;background:#fff;color:#176d8d;font-weight:600;cursor:pointer}.ejs-loading-card [hidden]{display:none!important}.ejs-auth-content[data-ejs-loading="true"] [data-enj-pending]{display:none!important}@keyframes ejs-wait-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.ejs-loading-card__spinner{animation:none;border-top-color:#197592}}@media(max-width:480px){.ejs-portal #ejs-sdk-status.ejs-loading-card:not([hidden]){flex-wrap:wrap}.ejs-loading-card__retry{margin-left:40px}}

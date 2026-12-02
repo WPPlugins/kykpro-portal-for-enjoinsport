@@ -1,0 +1,16 @@
+{
+    "name": "kykpro/athlete-portal-for-enjoinsport",
+    "description": "Athlete accounts and competition calendars for EnJoinSport partners.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.3",
+        "setasign/tfpdf": "1.34.0",
+        "shuchkin/simplexlsxgen": "1.5.17"
+    },
+    "config": {
+        "allow-plugins": false,
+        "platform": { "php": "7.3.0" },
+        "sort-packages": true
+    }
+}

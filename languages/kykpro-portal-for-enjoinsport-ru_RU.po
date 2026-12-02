@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kyk.pro Portal for EnJoinSport\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: kykpro-portal-for-enjoinsport\n"
+
+#. Plugin Name of the plugin
+msgid "Kyk.pro Portal for EnJoinSport"
+msgstr "Kyk.pro Кабинет EnJoinSport"
+
+#. Description of the plugin
+msgid "Add athlete sign-in, registration, profiles and a competition calendar to your organization's site using EnJoinSport."
+msgstr "Добавляет на сайт организации вход, регистрацию, профили спортсменов и календарь соревнований через EnJoinSport."
